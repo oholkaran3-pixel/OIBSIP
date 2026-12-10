@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Temperature Converter between Celsius, Fahrenheit, and Kelvin with real-time validation and absolute-zero checks.">
+  <title>Temperature Converter — Celsius, Fahrenheit &amp; Kelvin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Temperature Converter</h1>
+      <p class="site-subtitle">Convert between Celsius, Fahrenheit, and Kelvin with instant validation.</p>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <section class="converter-card" aria-labelledby="converter-heading">
+        <h2 id="converter-heading" class="visually-hidden">Temperature Conversion Tool</h2>
+
+        <form id="converter-form" class="converter-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="temp-input" class="form-label">Temperature Value</label>
+              <input
+                type="text"
+                id="temp-input"
+                name="temperature"
+                inputmode="decimal"
+                placeholder="e.g. 25, -40, +36.6"
+                autocomplete="off"
+                aria-describedby="error-message"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="unit-select" class="form-label">Input Unit</label>
+              <select id="unit-select" name="unit" class="form-select">
+                <option value="C">Celsius (&deg;C)</option>
+                <option value="F">Fahrenheit (&deg;F)</option>
+                <option value="K">Kelvin (K)</option>
+              </select>
+            </div>
+          </div>
+
+          <p id="error-message" class="error-message" role="alert" aria-live="polite"></p>
+
+          <button type="submit" id="convert-btn" class="btn-convert">Convert</button>
+        </form>
+
+        <div class="results-section" aria-live="polite">
+          <h3 class="results-heading">Converted Values</h3>
+          <div class="results-grid">
+            <div class="result-card">
+              <span class="result-unit">Celsius</span>
+              <span id="result-c" class="result-value">-- &deg;C</span>
+            </div>
+            <div class="result-card">
+              <span class="result-unit">Fahrenheit</span>
+              <span id="result-f" class="result-value">-- &deg;F</span>
+            </div>
+            <div class="result-card">
+              <span class="result-unit">Kelvin</span>
+              <span id="result-k" class="result-value">-- K</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built by Karan Ohol &bull; Oasis Infobyte Web Development &amp; Designing (Level 1, Task 3)</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
