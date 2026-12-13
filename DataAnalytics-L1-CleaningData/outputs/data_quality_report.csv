@@ -1,0 +1,6 @@
+Metric,Before Cleaning,After Cleaning
+Rows,891.0,891.0
+Columns,12.0,12.0
+Total Missing Values,866.0,0.0
+Duplicate Rows,0.0,0.0
+Memory Usage (KB),285.61,160.27
